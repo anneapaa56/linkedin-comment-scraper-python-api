@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project provides a Python interface for running the `bhansalisoft/linkedin-post-comments-scraper` Apify Actor. Pass a LinkedIn post URL and optional comment limit/run settings. The script waits for the Actor, retrieves its dataset, and exports the returned comments to JSON.
+This project provides a Python interface for running the [bhansalisoft/linkedin-post-comments-scraper](https://apify.com/bhansalisoft/linkedin-post-comments-scraper) Apify Actor. Pass a LinkedIn post URL and optional comment limit/run settings. The script waits for the Actor, retrieves its dataset, and exports the returned comments to JSON.
 
 ### Features
 
-- Run the `bhansalisoft/linkedin-post-comments-scraper` Apify Actor.
+- Run the [bhansalisoft/linkedin-post-comments-scraper](https://apify.com/bhansalisoft/linkedin-post-comments-scraper) Apify Actor.
 - Pass a LinkedIn post URL.
 - Set the maximum number of comments with `Limit` (the Actor describes 0 as unlimited).
 - Configure `Run_Last` and `Delay`.
